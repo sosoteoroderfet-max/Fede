@@ -1,26 +1,24 @@
 # Fede
 
-Descubre películas y series disponibles en España, consulta los próximos estrenos y organiza tus vídeos por título, temporada y episodio. Fede te ayuda a localizar capítulos pendientes, convertir archivos a H.264 y enviarlos a una biblioteca local o remota.
+Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**Versión 1.1.6 · Windows 10 y 11 de 64 bits (x64) · Portable**
-
-**[Descargar Fede para Windows (.zip)](https://github.com/sosoteoroderfet-max/Fede-1.1.6/releases/download/v1.1.6/Fede-1.1.6-Windows-x64.zip)**
+**[Descargar Fede 1.1.34 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.34/Fede-1.1.34-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
 
 ## Primer inicio
 
-1. Extrae el ZIP completo en una carpeta con permisos de escritura y abre **Fede.exe**.
-2. Elige un cliente BitTorrent instalado, como [qBittorrent](https://www.qbittorrent.org/download), y selecciona las carpetas para descargas, archivos temporales y vídeos organizados.
-3. Introduce tu [clave de API v3 de TMDB](https://www.themoviedb.org/settings/api) para activar el catálogo. Trakt, aMule y la conexión a un servidor son opcionales.
-4. Pulsa **Guardar y abrir catálogo**. Para repetir el asistente, ve a **Ajustes → Ver guía**.
+1. En Windows 10 u 11 de 64 bits, extrae el ZIP completo en una carpeta con permisos de escritura. Abre **Fede.exe**. Si falta [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/), instala Evergreen x64.
+2. Sigue el asistente. Selecciona tu cliente BitTorrent, por ejemplo [qBittorrent](https://www.qbittorrent.org/download). Para consultar sus búsquedas, activa la interfaz web y los complementos de búsqueda en el cliente y configura el acceso en Fede.
+3. Revisa las carpetas de entrada, proceso y biblioteca local. Introduce tu [clave de API v3 de TMDB](https://www.themoviedb.org/settings/api) para el catálogo. Trakt, aMule y el servidor son opcionales.
+4. Si conectas un servidor, elige la carpeta que contiene tus bibliotecas y pulsa **Biblioteca → Escanear ahora**. El escaneo es manual. En **Ajustes → Ver guía** puedes volver al asistente.
 
-Si Windows solicita [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/), instala Evergreen x64 y abre Fede de nuevo.
+## Uso diario
 
-## Cómo usar Fede
+- **Catálogo y Seguimiento**. Consulta tendencias, próximas emisiones y títulos que te faltan. Abre una ficha, elige capítulos o una temporada completa, aplica filtros y selecciona los archivos que quieres descargar. Utiliza contenido que tengas derecho a descargar.
+- **Descargas y Recodificación**. Consulta el progreso y convierte los vídeos que lo necesiten según tu perfil de audio y vídeo.
+- **Para subir**. Marca una serie, una temporada o capítulos sueltos. Comprueba el destino antes de enviar. Fede reutiliza las carpetas identificadas.
+- **Biblioteca → Archivos**. Ordena por tamaño, consulta las pistas o busca otra versión. Con **Recodificar**, Fede descarga una copia y la convierte en el PC.
+- **Reemplazar**. Compara los vídeos o revisa el perfil de una conversión. Solo al confirmar se sustituye el archivo del servidor. Reserva espacio local para el candidato y una copia de recuperación.
 
-- **Catálogo y seguimiento** — Busca un título, consulta dónde verlo y sigue sus próximas emisiones.
-- **Descargas** — Importa vídeos desde su ficha o configura fuentes en **Ajustes → Descargas**. Filtra por idioma y formato y elige qué archivos descargar.
-- **Recodificación** — Selecciona la pista y pulsa **Convertir**. Fede usa una gráfica compatible o el procesador.
-- **Biblioteca** — Para conectar otro equipo, abre **Ajustes → Servidor**, elige una conexión y explora las carpetas. Cuando veas juntas tus bibliotecas, pulsa **Usar esta carpeta** y guarda. Inicia el inventario con **Escanear ahora**.
-- **Para subir** — Selecciona los archivos, elige la biblioteca de destino y confirma la ruta. Cada envío completado actualiza el inventario.
+Fede comprueba las actualizaciones al abrirse y cada cinco minutos. También puedes pulsar **Ajustes → Equipo → Buscar actualizaciones**. El ZIP incluye la guía de uso completa.
 
-Utiliza contenido autorizado. Conserva la carpeta **datos** si actualizas en el mismo PC y con la misma cuenta de Windows. Para instalar en otro equipo, utiliza el ZIP original.
+This product uses the TMDB API but is not endorsed or certified by TMDB. Fede uses Trakt but is not endorsed or certified by Trakt.
