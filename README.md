@@ -2,7 +2,7 @@
 
 Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**[Descargar Fede 1.1.42 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.42/Fede-1.1.42-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+**[Descargar Fede 1.1.43 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.43/Fede-1.1.43-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
 
 Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, extrae el ZIP nuevo en una carpeta independiente. Conserva cualquier instalación anterior que contenga datos.
 
@@ -27,3 +27,11 @@ Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, 
 Fede comprueba las actualizaciones al abrirse y cada cinco minutos. También puedes pulsar **Ajustes → Equipo → Buscar actualizaciones**. El ZIP incluye la guía de uso completa.
 
 This product uses the TMDB API but is not endorsed or certified by TMDB. Fede uses Trakt but is not endorsed or certified by Trakt.
+
+## Filtros y archivos de la biblioteca
+
+**Peso máximo** permite elegir hasta 3, 6 o 12 GB, incluido el límite. En una temporada completa cuenta el peso de todo el torrent. Elige **Cualquiera** para incluir los archivos de peso desconocido.
+
+En **Biblioteca → Archivos → Compatibles**, elige películas o series. Abre un archivo para ver qué significa su aviso de subtítulos. **Sin pista** indica que Fede no identificó forzados en español. **Sin coincidencias** significa que tampoco encontró una referencia fiable en OpenSubtitles. Solo marca **No necesarios** si has comprobado que esa edición no los necesita. **Solo audio** indica que al archivo le falta vídeo.
+
+Durante un reemplazo, espera a que terminen el envío y la comprobación de la copia en el servidor. Cada fase muestra su propio avance. Puedes cancelar un escaneo mientras espera el acceso al servidor sin interrumpir el reemplazo.
