@@ -2,7 +2,7 @@
 
 Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**[Descargar Fede 1.1.48 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.48/Fede-1.1.48-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+**[Descargar Fede 1.1.49 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.49/Fede-1.1.49-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
 
 Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, extrae el ZIP nuevo en una carpeta independiente. Conserva cualquier instalación anterior que contenga datos.
 
@@ -25,6 +25,10 @@ Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, 
 - **Biblioteca → Archivos**. Alterna entre **Por recodificar** y **Compatibles**. Despliega series y temporadas, ordena por tamaño y marca uno o varios vídeos para buscar otra versión o convertirlos con el perfil activo. Si un archivo solo contiene audio, abre **Sin vídeo** y pulsa **Buscar reemplazo**. Si faltan datos, abre **Sin confirmar → Analizar pendientes** para leer solo las pistas pendientes.
 - **Archivos remotos**. Puedes renombrar, crear carpetas o borrar archivos ajenos a un envío en curso, incluso en la misma temporada. Fede protege las rutas de la cola y avisa si un cambio afecta a un archivo en uso. Durante el escaneo completo, espera a que se guarde el inventario.
 - **Seguimiento**. Las películas y los episodios que envías desde **Para subir** dejan de aparecer como faltantes al entrar en la cola. Si cancelas el envío o falla, vuelven a aparecer si siguen ausentes. Solo los envíos confirmados cuentan en la biblioteca.
+- **Limpieza local**. Fede retira las copias de las nuevas descargas gestionadas después de confirmar el envío o el reemplazo. Eliminar o descartar una versión también retira su original gestionado. Si un envío falla o está incompleto, conserva los archivos.
+- **aMule**. Si otro usuario está recibiendo el archivo, Fede espera antes de retirar el original. Mantén las dos aplicaciones abiertas para terminar la limpieza.
+- **qBittorrent**. Al completar o descartar todos los vídeos de un torrent gestionado, Fede deja de compartirlo y elimina sus archivos y extras identificados. Los documentos añadidos por separado se conservan. Consulta el estado en **Descargas → Historial**.
+- **Subtítulos**. Si el torrent incluye un único SRT forzado en español identificado junto al vídeo, por ejemplo «Título.es.forced.srt», Fede lo integra en el MKV y comprueba las pistas. Para otras ediciones, revisa **Forzados e idiomas** antes de enviar.
 - **Reemplazar**. Compara los vídeos o revisa el perfil de una conversión. Solo al confirmar se sustituye el archivo del servidor. Reserva espacio para ambos vídeos en el servidor.
 
 Fede comprueba las actualizaciones al abrirse y cada cinco minutos. También puedes pulsar **Ajustes → Equipo → Buscar actualizaciones**. El ZIP incluye la guía de uso completa.
