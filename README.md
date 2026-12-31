@@ -2,14 +2,14 @@
 
 Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**[Descargar Fede 1.1.37 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.37/Fede-1.1.37-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+**[Descargar Fede 1.1.38 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.38/Fede-1.1.38-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
 
 ## Primer inicio
 
 1. En Windows 10 u 11 de 64 bits, extrae el ZIP completo en una carpeta con permisos de escritura. Abre **Fede.exe**. Si falta [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/), instala Evergreen x64.
 2. Sigue el asistente. Selecciona tu cliente BitTorrent, por ejemplo [qBittorrent](https://www.qbittorrent.org/download). Para consultar sus búsquedas, activa la interfaz web y los complementos de búsqueda en el cliente y configura el acceso en Fede.
 3. Revisa las carpetas de entrada, proceso y biblioteca local. Introduce tu [clave de API v3 de TMDB](https://www.themoviedb.org/settings/api) para el catálogo. Trakt, aMule y el servidor son opcionales.
-4. Si conectas un servidor, elige la carpeta que contiene tus bibliotecas y pulsa **Biblioteca → Escanear ahora**. El escaneo es manual. En **Ajustes → Ver guía** puedes volver al asistente.
+4. Si conectas un servidor, elige la carpeta que contiene tus bibliotecas y pulsa **Biblioteca → Escanear ahora**. El escaneo es manual y reutiliza las pistas identificadas de los archivos que siguen iguales. En **Ajustes → Ver guía** puedes volver al asistente.
 
 ## Uso diario
 
@@ -17,7 +17,7 @@ Explora películas y series, sigue próximas emisiones y organiza tus vídeos en
 - **Resultados**. Las pestañas conservan las marcas. **Edición similar** sugiere coincidencias con otros capítulos por el grupo o las etiquetas del archivo. Cada vídeo se comprueba por separado. El desglose de qBittorrent indica qué complementos requieren acceso propio.
 - **Descargas y Recodificación**. Consulta el progreso y convierte los vídeos que lo necesiten según tu perfil de audio y vídeo.
 - **Para subir**. Marca una serie, una temporada o capítulos sueltos. Comprueba el destino antes de enviar. Fede reutiliza las carpetas identificadas.
-- **Biblioteca → Archivos**. Alterna entre **Por recodificar** y **Compatibles**. Despliega series y temporadas, ordena por tamaño y marca uno o varios vídeos para buscar otra versión o convertirlos con el perfil activo. Si faltan datos, abre **Sin confirmar → Analizar pendientes** para leer solo las pistas pendientes.
+- **Biblioteca → Archivos**. Alterna entre **Por recodificar** y **Compatibles**. Despliega series y temporadas, ordena por tamaño y marca uno o varios vídeos para buscar otra versión o convertirlos con el perfil activo. Si un archivo solo contiene audio, abre **Sin vídeo** y pulsa **Buscar reemplazo**. Si faltan datos, abre **Sin confirmar → Analizar pendientes** para leer solo las pistas pendientes.
 - **Reemplazar**. Compara los vídeos o revisa el perfil de una conversión. Solo al confirmar se sustituye el archivo del servidor. Reserva espacio local para el candidato y una copia de recuperación.
 
 Fede comprueba las actualizaciones al abrirse y cada cinco minutos. También puedes pulsar **Ajustes → Equipo → Buscar actualizaciones**. El ZIP incluye la guía de uso completa.
