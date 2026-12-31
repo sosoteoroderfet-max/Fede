@@ -2,7 +2,7 @@
 
 Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**[Descargar Fede 1.1.43 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.43/Fede-1.1.43-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+**[Descargar Fede 1.1.44 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.44/Fede-1.1.44-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
 
 Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, extrae el ZIP nuevo en una carpeta independiente. Conserva cualquier instalación anterior que contenga datos.
 
@@ -16,7 +16,8 @@ Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, 
 ## Uso diario
 
 - **Catálogo y Seguimiento**. Elige tendencias de 24 horas, semana o mes (con Trakt), consulta próximas emisiones y títulos que te faltan. Abre una ficha, elige capítulos o una temporada completa, aplica filtros y selecciona los archivos que quieres descargar. Los filtros se recuerdan en este PC hasta que los cambies o pulses **Restablecer filtros**. Utiliza contenido que tengas derecho a descargar.
-- **Resultados**. Las pestañas conservan las marcas. **Compatibilidad** indica si el formato cumple tu perfil. El idioma aparece junto a cada pista. **Español sin variante** indica que la muestra no permite distinguir castellano y latino. **Edición similar** sugiere coincidencias con otros capítulos por el grupo o las etiquetas del archivo. Cada vídeo se comprueba por separado. El desglose de qBittorrent indica qué complementos requieren acceso propio.
+- **Pestañas de búsqueda**. La marca verde indica qué pestañas tienen selección. La barra inferior suma el número y el peso de los archivos de todas las pestañas. **Descargar selección** los envía juntos tras confirmar la lista. Si alguno falla, queda marcado para reintentarlo. **Desmarcar todo** vacía la selección completa. Pulsa **×** para cerrar una pestaña. Si se van a quitar marcas, Fede pide confirmación.
+- **Resultados**. **Compatibilidad** indica si el formato cumple tu perfil. El idioma aparece junto a cada pista. **Español sin variante** indica que la muestra no permite distinguir castellano y latino. **Edición similar** sugiere coincidencias con otros capítulos por el grupo o las etiquetas del archivo. Cada vídeo se comprueba por separado. El desglose de qBittorrent indica qué complementos requieren acceso propio.
 - **Forzados e idiomas**. Desde Biblioteca o Para subir, revisa el idioma de las pistas y los subtítulos. En Ajustes → Catálogo añade la clave de [OpenSubtitles](https://www.opensubtitles.com/en/consumers) si quieres buscar forzados. Elige la edición antes de integrarla en el MKV. El reconocimiento de voz funciona en tu PC. La variante regional es orientativa.
 - **Descargas y Recodificación**. Consulta el progreso y convierte los vídeos que lo necesiten según tu perfil de audio y vídeo.
 - **Descargas → En este PC** permite reproducir las copias con [VLC](https://www.videolan.org/vlc/) y eliminarlas del PC con confirmación. Abre **Pendientes de verificación** para confirmar el audio o los forzados antes de enviar el archivo. La verificación manual se guarda en Fede. «Sin pista detectada» puede incluir traducciones incrustadas en la imagen.
