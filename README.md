@@ -2,7 +2,7 @@
 
 Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**[Descargar Fede 1.1.46 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.46/Fede-1.1.46-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+**[Descargar Fede 1.1.47 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.47/Fede-1.1.47-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
 
 Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, extrae el ZIP nuevo en una carpeta independiente. Conserva cualquier instalación anterior que contenga datos.
 
@@ -20,7 +20,7 @@ Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, 
 - **Resultados**. **Compatibilidad** indica si el formato cumple tu perfil. El idioma aparece junto a cada pista. **Español sin variante** indica que la muestra no permite distinguir castellano y latino. **Edición similar** sugiere coincidencias con otros capítulos por el grupo o las etiquetas del archivo. Cada vídeo se comprueba por separado. El desglose de qBittorrent indica qué complementos requieren acceso propio.
 - **Forzados e idiomas**. Desde Biblioteca o Para subir, revisa el idioma de las pistas y los subtítulos. En Ajustes → Catálogo añade la clave de [OpenSubtitles](https://www.opensubtitles.com/en/consumers) si quieres buscar forzados. Elige la edición antes de integrarla en el MKV. El reconocimiento de voz funciona en tu PC. La variante regional es orientativa.
 - **Descargas y Recodificación**. Consulta el progreso y convierte los vídeos que lo necesiten según tu perfil de audio y vídeo.
-- **Descargas → En este PC** permite reproducir las copias con [VLC](https://www.videolan.org/vlc/) y eliminarlas del PC con confirmación. Abre **Pendientes de verificación** para confirmar el audio o los forzados antes de enviar el archivo. La verificación manual se guarda en Fede. «Sin pista detectada» puede incluir traducciones incrustadas en la imagen.
+- **Descargas → En este PC** permite reproducir las copias con [VLC](https://www.videolan.org/vlc/) y eliminarlas del PC con confirmación. Abre **Pendientes de verificación** para confirmar el audio o los forzados antes de enviar el archivo. En **Verificar pistas**, elige el idioma de cada audio que reconozcas y pulsa **Guardar idiomas**. Puedes identificar solo el audio 3 y dejar los demás sin confirmar. Fede etiqueta la copia local sin recodificar. La decisión sobre los forzados se guarda en Fede. «Sin pista detectada» puede incluir traducciones incrustadas en la imagen.
 - **Para subir**. Marca una serie, una temporada o capítulos sueltos. Comprueba el destino antes de enviar. Fede reutiliza las carpetas identificadas.
 - **Biblioteca → Archivos**. Alterna entre **Por recodificar** y **Compatibles**. Despliega series y temporadas, ordena por tamaño y marca uno o varios vídeos para buscar otra versión o convertirlos con el perfil activo. Si un archivo solo contiene audio, abre **Sin vídeo** y pulsa **Buscar reemplazo**. Si faltan datos, abre **Sin confirmar → Analizar pendientes** para leer solo las pistas pendientes.
 - **Reemplazar**. Compara los vídeos o revisa el perfil de una conversión. Solo al confirmar se sustituye el archivo del servidor. Reserva espacio para ambos vídeos en el servidor.
