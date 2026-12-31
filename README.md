@@ -2,7 +2,7 @@
 
 Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**[Descargar Fede 1.1.45 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.45/Fede-1.1.45-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+**[Descargar Fede 1.1.46 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.46/Fede-1.1.46-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
 
 Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, extrae el ZIP nuevo en una carpeta independiente. Conserva cualquier instalación anterior que contenga datos.
 
@@ -23,7 +23,7 @@ Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, 
 - **Descargas → En este PC** permite reproducir las copias con [VLC](https://www.videolan.org/vlc/) y eliminarlas del PC con confirmación. Abre **Pendientes de verificación** para confirmar el audio o los forzados antes de enviar el archivo. La verificación manual se guarda en Fede. «Sin pista detectada» puede incluir traducciones incrustadas en la imagen.
 - **Para subir**. Marca una serie, una temporada o capítulos sueltos. Comprueba el destino antes de enviar. Fede reutiliza las carpetas identificadas.
 - **Biblioteca → Archivos**. Alterna entre **Por recodificar** y **Compatibles**. Despliega series y temporadas, ordena por tamaño y marca uno o varios vídeos para buscar otra versión o convertirlos con el perfil activo. Si un archivo solo contiene audio, abre **Sin vídeo** y pulsa **Buscar reemplazo**. Si faltan datos, abre **Sin confirmar → Analizar pendientes** para leer solo las pistas pendientes.
-- **Reemplazar**. Compara los vídeos o revisa el perfil de una conversión. Solo al confirmar se sustituye el archivo del servidor. Reserva espacio local para el candidato y una copia de recuperación.
+- **Reemplazar**. Compara los vídeos o revisa el perfil de una conversión. Solo al confirmar se sustituye el archivo del servidor. Reserva espacio para ambos vídeos en el servidor.
 
 Fede comprueba las actualizaciones al abrirse y cada cinco minutos. También puedes pulsar **Ajustes → Equipo → Buscar actualizaciones**. El ZIP incluye la guía de uso completa.
 
@@ -51,4 +51,10 @@ Pulsa **Explorar servidor**, elige la raíz de la biblioteca y guarda los ajuste
 
 Abre **Biblioteca → Archivos**, marca los vídeos y pulsa **Buscar reemplazos**. Cada pestaña muestra el tamaño y los códecs de su original. Los resultados indican la diferencia de espacio cuando se conoce el tamaño. El anuncio solo orienta. Comprueba las pistas del candidato antes de sustituirlo. Para actualizar los datos de un archivo concreto, selecciónalo y pulsa **Reanalizar pistas**.
 
-Al reemplazar se necesita espacio para el candidato y el original en el servidor. Fede comprueba el candidato antes de cambiar los nombres y conserva una copia local de recuperación. Si se interrumpe el proceso, abre **Reemplazar** y revisa el estado antes de repetir el envío.
+Para reemplazar un archivo, reserva espacio en el servidor para el original y el candidato. Fede sube el candidato con un nombre temporal y comprueba su huella SHA-256. El original permanece en el servidor hasta que Fede ha verificado el envío y actualizado el inventario.
+
+En **Reemplazar**, puedes **Retirar de la cola** una tarea pendiente o **Cancelar** durante la preparación, el envío o la verificación. Si el candidato ya llegó, pulsa **Continuar verificación** para aprovechar la subida. El intercambio final y la recuperación del original deben terminar sin interrupciones. Tras un corte de conexión, vuelve a conectar la misma biblioteca y usa **Comprobar y recuperar**.
+
+## Conversión de vídeo
+
+Fede calcula la tasa de vídeo según la duración, el tamaño del original y las pistas de audio. Si una conversión anterior superó el límite del 120 %, abre **Recodificación → Revisar**, revisa las pistas y pulsa **Convertir**.
