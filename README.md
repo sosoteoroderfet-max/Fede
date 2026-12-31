@@ -2,7 +2,7 @@
 
 Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**[Descargar Fede 1.1.35 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.35/Fede-1.1.35-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+**[Descargar Fede 1.1.36 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.36/Fede-1.1.36-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
 
 ## Primer inicio
 
@@ -13,10 +13,10 @@ Explora películas y series, sigue próximas emisiones y organiza tus vídeos en
 
 ## Uso diario
 
-- **Catálogo y Seguimiento**. Consulta tendencias, próximas emisiones y títulos que te faltan. Abre una ficha, elige capítulos o una temporada completa, aplica filtros y selecciona los archivos que quieres descargar. Utiliza contenido que tengas derecho a descargar.
+- **Catálogo y Seguimiento**. Consulta tendencias, próximas emisiones y títulos que te faltan. Abre una ficha, elige capítulos o una temporada completa, aplica filtros y selecciona los archivos que quieres descargar. Los filtros se recuerdan en este PC hasta que los cambies o pulses **Restablecer filtros**. Utiliza contenido que tengas derecho a descargar.
 - **Descargas y Recodificación**. Consulta el progreso y convierte los vídeos que lo necesiten según tu perfil de audio y vídeo.
 - **Para subir**. Marca una serie, una temporada o capítulos sueltos. Comprueba el destino antes de enviar. Fede reutiliza las carpetas identificadas.
-- **Biblioteca → Archivos**. Alterna entre **Por recodificar** y **Compatibles**. Despliega series y temporadas, ordena por tamaño y marca uno o varios vídeos para buscar otra versión o convertirlos con el perfil activo. Si faltan datos, abre **Sin confirmar**.
+- **Biblioteca → Archivos**. Alterna entre **Por recodificar** y **Compatibles**. Despliega series y temporadas, ordena por tamaño y marca uno o varios vídeos para buscar otra versión o convertirlos con el perfil activo. Si faltan datos, abre **Sin confirmar → Analizar pendientes** para leer solo las pistas pendientes.
 - **Reemplazar**. Compara los vídeos o revisa el perfil de una conversión. Solo al confirmar se sustituye el archivo del servidor. Reserva espacio local para el candidato y una copia de recuperación.
 
 Fede comprueba las actualizaciones al abrirse y cada cinco minutos. También puedes pulsar **Ajustes → Equipo → Buscar actualizaciones**. El ZIP incluye la guía de uso completa.
