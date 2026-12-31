@@ -2,7 +2,7 @@
 
 Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**[Descargar Fede 1.1.47 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.47/Fede-1.1.47-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+**[Descargar Fede 1.1.48 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.48/Fede-1.1.48-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
 
 Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, extrae el ZIP nuevo en una carpeta independiente. Conserva cualquier instalación anterior que contenga datos.
 
@@ -23,6 +23,8 @@ Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, 
 - **Descargas → En este PC** permite reproducir las copias con [VLC](https://www.videolan.org/vlc/) y eliminarlas del PC con confirmación. Abre **Pendientes de verificación** para confirmar el audio o los forzados antes de enviar el archivo. En **Verificar pistas**, elige el idioma de cada audio que reconozcas y pulsa **Guardar idiomas**. Puedes identificar solo el audio 3 y dejar los demás sin confirmar. Fede etiqueta la copia local sin recodificar. La decisión sobre los forzados se guarda en Fede. «Sin pista detectada» puede incluir traducciones incrustadas en la imagen.
 - **Para subir**. Marca una serie, una temporada o capítulos sueltos. Comprueba el destino antes de enviar. Fede reutiliza las carpetas identificadas.
 - **Biblioteca → Archivos**. Alterna entre **Por recodificar** y **Compatibles**. Despliega series y temporadas, ordena por tamaño y marca uno o varios vídeos para buscar otra versión o convertirlos con el perfil activo. Si un archivo solo contiene audio, abre **Sin vídeo** y pulsa **Buscar reemplazo**. Si faltan datos, abre **Sin confirmar → Analizar pendientes** para leer solo las pistas pendientes.
+- **Archivos remotos**. Puedes renombrar, crear carpetas o borrar archivos ajenos a un envío en curso, incluso en la misma temporada. Fede protege las rutas de la cola y avisa si un cambio afecta a un archivo en uso. Durante el escaneo completo, espera a que se guarde el inventario.
+- **Seguimiento**. Las películas y los episodios que envías desde **Para subir** dejan de aparecer como faltantes al entrar en la cola. Si cancelas el envío o falla, vuelven a aparecer si siguen ausentes. Solo los envíos confirmados cuentan en la biblioteca.
 - **Reemplazar**. Compara los vídeos o revisa el perfil de una conversión. Solo al confirmar se sustituye el archivo del servidor. Reserva espacio para ambos vídeos en el servidor.
 
 Fede comprueba las actualizaciones al abrirse y cada cinco minutos. También puedes pulsar **Ajustes → Equipo → Buscar actualizaciones**. El ZIP incluye la guía de uso completa.
