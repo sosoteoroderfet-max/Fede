@@ -2,11 +2,13 @@
 
 Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**[Descargar Fede 1.1.39 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.39/Fede-1.1.39-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+**[Descargar Fede 1.1.40 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.40/Fede-1.1.40-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+
+Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, extrae el ZIP nuevo en una carpeta independiente. Conserva cualquier instalación anterior que contenga datos.
 
 ## Primer inicio
 
-1. En Windows 10 u 11 de 64 bits, extrae el ZIP completo en una carpeta con permisos de escritura. Abre **Fede.exe**. Si falta [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/), instala Evergreen x64.
+1. En Windows 10 u 11 de 64 bits, pulsa **Extraer todo** y elige una carpeta local con permisos de escritura. Abre **Fede.exe** desde la carpeta extraída. Mantén **bin** y **_internal** junto al ejecutable. Si falta [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/), instala Evergreen x64.
 2. Sigue el asistente. Selecciona tu cliente BitTorrent, por ejemplo [qBittorrent](https://www.qbittorrent.org/download). Para consultar sus búsquedas, activa la interfaz web y los complementos de búsqueda en el cliente y configura el acceso en Fede.
 3. Revisa las carpetas de entrada, proceso y biblioteca local. Introduce tu [clave de API v3 de TMDB](https://www.themoviedb.org/settings/api) para el catálogo. Trakt, aMule y el servidor son opcionales.
 4. Si conectas un servidor, elige la carpeta que contiene tus bibliotecas y pulsa **Biblioteca → Escanear ahora**. El escaneo es manual y reutiliza las pistas identificadas de los archivos que siguen iguales. En **Ajustes → Ver guía** puedes volver al asistente.
