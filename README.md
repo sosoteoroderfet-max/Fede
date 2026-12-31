@@ -2,7 +2,7 @@
 
 Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**[Descargar Fede 1.1.38 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.38/Fede-1.1.38-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+**[Descargar Fede 1.1.39 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.39/Fede-1.1.39-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
 
 ## Primer inicio
 
@@ -14,7 +14,7 @@ Explora películas y series, sigue próximas emisiones y organiza tus vídeos en
 ## Uso diario
 
 - **Catálogo y Seguimiento**. Consulta tendencias, próximas emisiones y títulos que te faltan. Abre una ficha, elige capítulos o una temporada completa, aplica filtros y selecciona los archivos que quieres descargar. Los filtros se recuerdan en este PC hasta que los cambies o pulses **Restablecer filtros**. Utiliza contenido que tengas derecho a descargar.
-- **Resultados**. Las pestañas conservan las marcas. **Edición similar** sugiere coincidencias con otros capítulos por el grupo o las etiquetas del archivo. Cada vídeo se comprueba por separado. El desglose de qBittorrent indica qué complementos requieren acceso propio.
+- **Resultados**. Las pestañas conservan las marcas. **Compatibilidad** indica si el formato cumple tu perfil. El idioma aparece junto a cada pista. **Español sin variante** indica que la muestra no permite distinguir castellano y latino. **Edición similar** sugiere coincidencias con otros capítulos por el grupo o las etiquetas del archivo. Cada vídeo se comprueba por separado. El desglose de qBittorrent indica qué complementos requieren acceso propio.
 - **Descargas y Recodificación**. Consulta el progreso y convierte los vídeos que lo necesiten según tu perfil de audio y vídeo.
 - **Para subir**. Marca una serie, una temporada o capítulos sueltos. Comprueba el destino antes de enviar. Fede reutiliza las carpetas identificadas.
 - **Biblioteca → Archivos**. Alterna entre **Por recodificar** y **Compatibles**. Despliega series y temporadas, ordena por tamaño y marca uno o varios vídeos para buscar otra versión o convertirlos con el perfil activo. Si un archivo solo contiene audio, abre **Sin vídeo** y pulsa **Buscar reemplazo**. Si faltan datos, abre **Sin confirmar → Analizar pendientes** para leer solo las pistas pendientes.
