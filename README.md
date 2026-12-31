@@ -2,7 +2,7 @@
 
 Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**[Descargar Fede 1.1.34 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.34/Fede-1.1.34-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+**[Descargar Fede 1.1.35 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.35/Fede-1.1.35-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
 
 ## Primer inicio
 
@@ -16,7 +16,7 @@ Explora películas y series, sigue próximas emisiones y organiza tus vídeos en
 - **Catálogo y Seguimiento**. Consulta tendencias, próximas emisiones y títulos que te faltan. Abre una ficha, elige capítulos o una temporada completa, aplica filtros y selecciona los archivos que quieres descargar. Utiliza contenido que tengas derecho a descargar.
 - **Descargas y Recodificación**. Consulta el progreso y convierte los vídeos que lo necesiten según tu perfil de audio y vídeo.
 - **Para subir**. Marca una serie, una temporada o capítulos sueltos. Comprueba el destino antes de enviar. Fede reutiliza las carpetas identificadas.
-- **Biblioteca → Archivos**. Ordena por tamaño, consulta las pistas o busca otra versión. Con **Recodificar**, Fede descarga una copia y la convierte en el PC.
+- **Biblioteca → Archivos**. Alterna entre **Por recodificar** y **Compatibles**. Despliega series y temporadas, ordena por tamaño y marca uno o varios vídeos para buscar otra versión o convertirlos con el perfil activo. Si faltan datos, abre **Sin confirmar**.
 - **Reemplazar**. Compara los vídeos o revisa el perfil de una conversión. Solo al confirmar se sustituye el archivo del servidor. Reserva espacio local para el candidato y una copia de recuperación.
 
 Fede comprueba las actualizaciones al abrirse y cada cinco minutos. También puedes pulsar **Ajustes → Equipo → Buscar actualizaciones**. El ZIP incluye la guía de uso completa.
