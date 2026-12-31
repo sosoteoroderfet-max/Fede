@@ -2,7 +2,7 @@
 
 Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**[Descargar Fede 1.1.44 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.44/Fede-1.1.44-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+**[Descargar Fede 1.1.45 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.45/Fede-1.1.45-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
 
 Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, extrae el ZIP nuevo en una carpeta independiente. Conserva cualquier instalación anterior que contenga datos.
 
@@ -36,3 +36,19 @@ This product uses the TMDB API but is not endorsed or certified by TMDB. Fede us
 En **Biblioteca → Archivos → Compatibles**, elige películas o series. Abre un archivo para ver qué significa su aviso de subtítulos. **Sin pista** indica que Fede no identificó forzados en español. **Sin coincidencias** significa que tampoco encontró una referencia fiable en OpenSubtitles. Solo marca **No necesarios** si has comprobado que esa edición no los necesita. **Solo audio** indica que al archivo le falta vídeo.
 
 Durante un reemplazo, espera a que terminen el envío y la comprobación de la copia en el servidor. Cada fase muestra su propio avance. Puedes cancelar un escaneo mientras espera el acceso al servidor sin interrumpir el reemplazo.
+
+## Acceso por Tailscale
+
+En **Ajustes → Servidor**, marca **Conectar a través de Tailscale** y pulsa **Ver equipos de Tailscale**. Elige el servidor que contiene la biblioteca. Tailscale debe estar conectado en Windows y el equipo debe ser visible para tu cuenta.
+
+- **WinSCP y SSH**. Elige SFTP, importa la sesión o indica los datos del servidor y comprueba la huella SHA-256 con WinSCP. Si el servidor tiene activado **Tailscale SSH**, selecciónalo en **Acceso SSH** y usa el usuario del sistema remoto. Si utilizas SSH convencional a través de la red privada, deja **Contraseña del servidor**. Puedes elegir **SCP** para las subidas si el servidor admite ese comando. La exploración, lectura y verificación requieren SFTP.
+- **File Browser o WebDAV**. Indica el nombre completo del equipo con HTTPS, el puerto y la ruta del servicio. HTTP solo está disponible con una IP de Tailscale verificada en la lista de equipos. Escribe las credenciales del servicio.
+- **SMB**. Abre primero la ruta de red del equipo compartido en el Explorador de Windows y selecciona esa carpeta desde Fede.
+
+Pulsa **Explorar servidor**, elige la raíz de la biblioteca y guarda los ajustes. Si no puedes entrar, revisa los permisos de red, de SSH y de la carpeta con quien administra el servidor.
+
+## Comparar versiones
+
+Abre **Biblioteca → Archivos**, marca los vídeos y pulsa **Buscar reemplazos**. Cada pestaña muestra el tamaño y los códecs de su original. Los resultados indican la diferencia de espacio cuando se conoce el tamaño. El anuncio solo orienta. Comprueba las pistas del candidato antes de sustituirlo. Para actualizar los datos de un archivo concreto, selecciónalo y pulsa **Reanalizar pistas**.
+
+Al reemplazar se necesita espacio para el candidato y el original en el servidor. Fede comprueba el candidato antes de cambiar los nombres y conserva una copia local de recuperación. Si se interrumpe el proceso, abre **Reemplazar** y revisa el estado antes de repetir el envío.
