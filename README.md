@@ -2,7 +2,7 @@
 
 Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**[Descargar Fede 1.1.56 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.56/Fede-1.1.56-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+**[Descargar Fede 1.1.57 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.57/Fede-1.1.57-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
 
 Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, extrae el ZIP nuevo en una carpeta independiente. Conserva cualquier instalación anterior que contenga datos.
 
@@ -44,6 +44,14 @@ This product uses the TMDB API but is not endorsed or certified by TMDB. Fede us
 En **Biblioteca → Archivos → Compatibles**, elige películas o series. Abre un archivo para ver qué significa su aviso de subtítulos. **Sin pista** indica que Fede no identificó forzados en español. **Sin coincidencias** significa que tampoco encontró una referencia fiable en OpenSubtitles. Solo marca **No necesarios** si has comprobado que esa edición no los necesita. **Solo audio** indica que al archivo le falta vídeo.
 
 Durante un reemplazo, espera a que terminen el envío y la comprobación de la copia en el servidor. Cada fase muestra su propio avance. Puedes cancelar un escaneo mientras espera el acceso al servidor sin interrumpir el reemplazo.
+
+## Bibliotecas en varios discos
+
+En **Ajustes → Servidor** elige SFTP. Si las carpetas están juntas, puedes seleccionar su carpeta común con **Usar esta carpeta**.
+
+Si están en discos o rutas diferentes, abre **Explorar servidor**, entra en la carpeta final de películas y pulsa **Añadir como biblioteca**. Pulsa **Añadir otra biblioteca** y repite con la carpeta de series. Utiliza las rutas que ves en WinSCP y elige carpetas con nombres distintos. Fede solo inventariará las seleccionadas.
+
+En **Probar una subida**, elige el destino y confirma la prueba de escritura, lectura y eliminación de un archivo temporal de 64 KiB. Repite con cada biblioteca. Guarda los ajustes y pulsa **Biblioteca → Escanear ahora** para crear el inventario de esa selección. Quitar una ruta de Fede conserva los archivos del servidor.
 
 ## Acceso por Tailscale
 
