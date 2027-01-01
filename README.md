@@ -2,7 +2,7 @@
 
 Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**[Descargar Fede 1.1.57 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.57/Fede-1.1.57-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+**[Descargar Fede 1.1.58 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.58/Fede-1.1.58-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
 
 Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, extrae el ZIP nuevo en una carpeta independiente. Conserva cualquier instalación anterior que contenga datos.
 
@@ -47,11 +47,14 @@ Durante un reemplazo, espera a que terminen el envío y la comprobación de la c
 
 ## Bibliotecas en varios discos
 
-En **Ajustes → Servidor** elige SFTP. Si las carpetas están juntas, puedes seleccionar su carpeta común con **Usar esta carpeta**.
+En **Ajustes → Servidor** elige SFTP. Si todas las bibliotecas están juntas en un disco, puedes elegir **Carpeta común** y pulsar **Usar esta carpeta**.
 
-Si están en discos o rutas diferentes, abre **Explorar servidor**, entra en la carpeta final de películas y pulsa **Añadir como biblioteca**. Pulsa **Añadir otra biblioteca** y repite con la carpeta de series. Utiliza las rutas que ves en WinSCP y elige carpetas con nombres distintos. Fede solo inventariará las seleccionadas.
+1. Si usas discos o ubicaciones diferentes, selecciona **Varias rutas o discos → Añadir biblioteca**.
+2. Entra en cada disco y marca la casilla de la carpeta final de películas o series. Utiliza las rutas que ves en WinSCP y elige carpetas con nombres distintos. También puedes pulsar **Añadir otra biblioteca** después de cerrar el explorador.
+3. Comprueba la lista de rutas. En **Probar una subida** puedes elegir cada destino y comprobar la escritura, lectura y eliminación de un archivo temporal de 64 KiB.
+4. Guarda los ajustes y pulsa **Biblioteca → Escanear ahora**. Fede recorre solo las carpetas seleccionadas, reúne los títulos en una vista y muestra el espacio de cada ruta por separado.
 
-En **Probar una subida**, elige el destino y confirma la prueba de escritura, lectura y eliminación de un archivo temporal de 64 KiB. Repite con cada biblioteca. Guarda los ajustes y pulsa **Biblioteca → Escanear ahora** para crear el inventario de esa selección. Quitar una ruta de Fede conserva los archivos del servidor.
+El tamaño de la biblioteca cuenta los archivos de esa carpeta. El espacio ocupado y el libre corresponden a todo su disco. Si seleccionas dos carpetas del mismo disco, comparten capacidad. Si el servidor no informa del espacio, Fede lo indica. Quitar una ruta de Ajustes conserva los archivos en el servidor.
 
 ## Acceso por Tailscale
 
