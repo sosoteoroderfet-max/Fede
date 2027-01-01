@@ -2,7 +2,7 @@
 
 Explora películas y series, sigue próximas emisiones y organiza tus vídeos en Windows. Puedes trabajar en tu PC o conectar una biblioteca mediante SFTP, SMB, WebDAV o File Browser.
 
-**[Descargar Fede 1.1.55 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.55/Fede-1.1.55-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
+**[Descargar Fede 1.1.56 para Windows x64](https://github.com/sosoteoroderfet-max/Fede/releases/download/v1.1.56/Fede-1.1.56-Windows-x64.zip)** · [Todas las versiones](https://github.com/sosoteoroderfet-max/Fede/releases)
 
 Si una versión anterior muestra un error de **Python.Runtime.dll** al abrirse, extrae el ZIP nuevo en una carpeta independiente. Conserva cualquier instalación anterior que contenga datos.
 
@@ -49,7 +49,7 @@ Durante un reemplazo, espera a que terminen el envío y la comprobación de la c
 
 En **Ajustes → Servidor**, marca **Conectar a través de Tailscale** y pulsa **Ver equipos de Tailscale**. Elige el servidor que contiene la biblioteca. Tailscale debe estar conectado en Windows y el equipo debe ser visible para tu cuenta.
 
-- **WinSCP y SSH**. Elige SFTP, importa la sesión o indica los datos del servidor y comprueba la huella SHA-256 con WinSCP. Si el servidor tiene activado **Tailscale SSH**, selecciónalo en **Acceso SSH** y usa el usuario del sistema remoto. Si utilizas SSH convencional a través de la red privada, deja **Contraseña del servidor**. Puedes elegir **SCP** para las subidas si el servidor admite ese comando. La exploración, lectura y verificación requieren SFTP.
+- **WinSCP y SSH**. Elige SFTP, importa la sesión o indica los datos del servidor y comprueba la huella SHA-256 con WinSCP. Si el servidor tiene activado **Tailscale SSH**, selecciónalo en **Acceso SSH** y usa el usuario del sistema remoto. Para SSH convencional, elige el acceso que admite tu servidor, con **Contraseña del servidor**, **Clave privada** o **Agente SSH**. Si utilizas un archivo, selecciona tu clave privada local de OpenSSH o PPK Ed25519 desde **Elegir clave privada**. Escribe su frase solo si está protegida. También puedes cargar la clave en Pageant o el agente OpenSSH y seleccionar su huella en Fede. Puedes elegir **SCP** para las subidas si el servidor admite ese comando. La exploración, lectura y verificación requieren SFTP.
 - **File Browser o WebDAV**. Indica el nombre completo del equipo con HTTPS, el puerto y la ruta del servicio. HTTP solo está disponible con una IP de Tailscale verificada en la lista de equipos. Escribe las credenciales del servicio.
 - **SMB**. Abre primero la ruta de red del equipo compartido en el Explorador de Windows y selecciona esa carpeta desde Fede.
 
